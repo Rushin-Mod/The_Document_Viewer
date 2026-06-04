@@ -1,0 +1,36 @@
+/The_Document_Viewer    
+│   bg.png
+│   bg2.png
+│   index.css
+│   index.html
+│   index.js
+│   test image.png
+│   Untitled design.png
+│
+├───audio
+│       audio.css
+│       audio.html
+│       audio.js
+│       bg2.png
+│
+├───Documentation
+│       Directory Layout.txt
+│
+├───image
+│       bg2.png
+│       image-viewer.css
+│       image-viewer.html
+│       image-viewer.js
+│
+├───pdf
+│       bg2.png
+│       pdf.css
+│       pdf.html
+│       pdf.js
+│       sample.pdf
+│
+└───text
+        bg2.png
+        text-viewer.css
+        text-viewer.html
+        text-viewer.js

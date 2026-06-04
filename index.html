@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Document Viewer</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="test image.png">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+<!-- <header class="topbar"> -->
+    <div class="title">
+        <h1>The Document Viewer</h1>
+    </div>
+<!-- </header> -->
+
+<main class="hero">
+    <h1>View Documents with Precision</h1>
+
+    <p class="description">
+        A fast, distraction-free document viewing experience built for clarity,
+        accuracy, and performance.
+    </p>
+
+    <button id="openDocumentBtn" class="primary-action" type="button">
+      Open Document
+    </button>
+    <!-- Upload Document Modal -->
+<div id="uploadOverlay" class="modal-overlay hidden">
+  <div class="modal upload-modal">
+
+    <div class="modal-header">
+      <span>Open Document</span>
+      <button id="closeUpload">✕</button>
+    </div>
+
+    <div class="modal-body upload-body">
+      <div class="upload-zone" id="uploadZone">
+        <div class="upload-icon">📄</div>
+        <div class="upload-text">
+          <strong>Select a document</strong>
+          <span>or drag and drop it here</span>
+        </div>
+
+        <label class="upload-btn">
+          Choose File
+          <input type="file" id="fileInput" hidden>
+        </label>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+</main>
+<script src="index.js"></script>
+<footer class="footer">
+    <span>Delvolped by Rushin Modi with no love</span>
+</footer>
+
+</body>
+</html>

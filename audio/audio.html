@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Audio Player</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="audio.css">
+</head>
+<body>
+
+<header class="topbar">
+    <button id="homeBtn" class="home-btn">Home</button>
+    <h1 class="title">Audio Viewer</h1>
+</header>
+
+<main id="viewerContainer">
+    <div id="audioWrapper">
+
+        <!-- Cover Art -->
+        <div id="coverContainer">
+            <img id="coverImg" src="" alt="Cover Art" />
+            <div id="coverFallback">
+                <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="50" cy="50" r="28" fill="none" stroke="#333" stroke-width="2"/>
+                    <circle cx="50" cy="50" r="10" fill="none" stroke="#555" stroke-width="2"/>
+                    <circle cx="50" cy="50" r="3" fill="#888"/>
+                    <line x1="50" y1="22" x2="50" y2="10" stroke="#444" stroke-width="1.5"/>
+                    <line x1="50" y1="78" x2="50" y2="90" stroke="#444" stroke-width="1.5"/>
+                    <line x1="22" y1="50" x2="10" y2="50" stroke="#444" stroke-width="1.5"/>
+                    <line x1="78" y1="50" x2="90" y2="50" stroke="#444" stroke-width="1.5"/>
+                </svg>
+            </div>
+        </div>
+
+        <!-- Track Info -->
+        <div id="trackInfo">
+            <div id="trackTitle">Unknown Track</div>
+            <div id="trackArtist">Unknown Artist</div>
+            <div id="trackAlbum"></div>
+        </div>
+
+        <!-- Audio Element -->
+        <audio id="audio" controls></audio>
+
+        <!-- Metadata Grid -->
+        <div id="meta" class="meta">
+            <div class="meta-item">
+                <span class="meta-label">File</span>
+                <span class="meta-value" id="name">—</span>
+            </div>
+            <div class="meta-item">
+                <span class="meta-label">Format</span>
+                <span class="meta-value" id="type">—</span>
+            </div>
+            <div class="meta-item">
+                <span class="meta-label">Duration</span>
+                <span class="meta-value" id="duration">—</span>
+            </div>
+            <div class="meta-item">
+                <span class="meta-label">Size</span>
+                <span class="meta-value" id="filesize">—</span>
+            </div>
+        </div>
+
+    </div>
+</main>
+
+<script src="audio.js"></script>
+</body>
+</html>

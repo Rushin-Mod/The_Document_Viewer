@@ -1,0 +1,21 @@
+/viewer
+  ├── viewer.html              ← universal launcher
+  │
+  ├── pdf/
+  │   ├── pdfv.html
+  │   ├── pdfv.css
+  │   └── pdfv.js
+  │
+  ├── text/
+  │   └── text-viewer.html
+  │
+  ├── image/
+  │   └── image-viewer.html
+  │
+  ├── docx/
+  │   └── docx-viewer.html
+  │
+  ├── spreadsheet/
+  │   └── spreadsheet-viewer.html
+  │
+  └── unsupported.html

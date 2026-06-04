@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Image Viewer</title>
+    <link rel="icon" href="../test image.png">
+    <link rel="stylesheet" href="image-viewer.css">
+</head>
+<body>
+
+<div id="app">
+
+    <div class="title">
+        <h1>The Document Viewer → Image</h1>
+    </div>
+
+    <div id="toolbar">
+        <div class="toolbar-left">
+            <button id="homeBtn" class="primary-btn">Home</button>
+        </div>
+
+        <div class="toolbar-center">
+            <span id="fileInfo">Image File</span>
+        </div>
+
+        <div class="toolbar-right">
+            <button id="zoomOutBtn" class="primary-btn">−</button>
+            <button id="zoomInBtn" class="primary-btn">+</button>
+            <button id="fitBtn" class="primary-btn">Fit</button>
+            <button id="propsBtn" class="primary-btn">Properties</button>
+        </div>
+    </div>
+
+    <div id="viewerContainer">
+        <div id="imageWrapper">
+            <img id="imageElement" alt="Loaded image">
+        </div>
+    </div>
+
+</div>
+
+<!-- EXIF Properties Modal -->
+<div id="propsOverlay" class="modal-overlay hidden">
+    <div class="modal exif-modal">
+        <div class="modal-header">
+            <span>Image Properties (EXIF)</span>
+            <button id="closeProps">✕</button>
+        </div>
+
+        <div class="modal-body">
+            <!-- GPS Map Preview -->
+        <div id="mapPreview" class="map-preview hidden">
+            <img id="mapImage" alt="Location preview">
+        </div>
+
+            <table id="exifTable"></table>
+
+            <div id="noExif" class="no-exif hidden">
+                No EXIF metadata found.
+            </div>
+
+            <div id="gpsActions" class="gps-actions hidden">
+                <button id="openMapBtn" class="primary-btn">
+                    View Location on Map
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/exif-js"></script>
+<script src="image-viewer.js"></script>
+
+</body>
+</html>

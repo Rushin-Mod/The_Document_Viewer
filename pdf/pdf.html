@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>PDF Viewer</title>
+    <link rel="icon" href="../test image.png">
+    <link rel="stylesheet" href="pdf.css">
+</head>
+<body>
+
+<div id="app">
+    <div class="title">
+        <h1>The Document Viewer → PDF</h1>
+    </div>
+
+    <div id="toolbar">
+        <!-- LEFT -->
+        <div class="toolbar-left">
+            <button id="homeBtn" class="primary-btn">Home</button>
+        </div>
+
+        <!-- CENTER -->
+        <div class="toolbar-center">
+            <button id="zoomOut">−</button>
+            <span id="zoomLevel">100%</span>
+            <button id="zoomIn">+</button>
+        </div>
+
+        <!-- RIGHT -->
+        <div class="toolbar-right">
+            <button id="docPropsBtn">ⓘ</button>
+            <button id="fullscreenBtn">⛶</button>
+            <button id="fitToggleBtn">↔</button>
+        </div>
+    </div>
+
+    <div id="docPropsOverlay" class="modal-overlay hidden">
+        <div class="modal">
+            <div class="modal-header">
+                <span>Document Properties</span>
+                <button id="closeDocProps">✕</button>
+            </div>
+
+            <div class="modal-body">
+                <table class="props-table">
+                    <tr><td>Title</td><td id="prop-title">—</td></tr>
+                    <tr><td>Author</td><td id="prop-author">—</td></tr>
+                    <tr><td>Subject</td><td id="prop-subject">—</td></tr>
+                    <tr><td>Keywords</td><td id="prop-keywords">—</td></tr>
+                    <tr><td>Creator</td><td id="prop-creator">—</td></tr>
+                    <tr><td>Producer</td><td id="prop-producer">—</td></tr>
+                    <tr><td>Created</td><td id="prop-created">—</td></tr>
+                    <tr><td>Modified</td><td id="prop-modified">—</td></tr>
+                    <tr><td>Pages</td><td id="prop-pages">—</td></tr>
+                    <tr><td>PDF Version</td><td id="prop-version">—</td></tr>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <div id="viewerContainer"></div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script src="pdf.js"></script>
+
+</body>
+</html>

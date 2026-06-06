@@ -150,6 +150,8 @@ h1 em {
    ================================ */
 
 .primary-action {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+
     align-self: flex-start;
 
     padding: 14px 28px;

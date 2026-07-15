@@ -125,10 +125,6 @@ No installation, dependencies, or build tools are required.
 | Browser | Supported |
 |----------|-----------|
 | Google Chrome | ✅ |
-| Microsoft Edge | ✅ |
-| Mozilla Firefox | ✅ |
-| Brave | ✅ |
-| Opera | ✅ |
 
 ---
 

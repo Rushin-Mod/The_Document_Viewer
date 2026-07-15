@@ -1,22 +1,26 @@
 # 📄 The Document Viewer
 
-A lightweight, responsive, and easy-to-use document viewer built using **HTML, CSS, and JavaScript**. This project provides dedicated viewers for different document types including **Text, PDF, Images, and Audio** with a clean user interface.
+A lightweight, responsive, and easy-to-use **Document Viewer** built using **HTML, CSS, and JavaScript**. This project enables users to view different file types through dedicated viewers for **Text, Images, PDF documents, and Audio files**, all within a clean, responsive, and modern interface.
+
+---
 
 ## ✨ Features
 
-- 📄 Text File Viewer
-- 🖼️ Image Viewer
-- 📑 PDF Viewer
-- 🎵 Audio Player
-- 🎨 Modern responsive UI
+- 📄 View multiple text-based file formats
+- 🖼️ Open and preview common image formats
+- 📑 Display PDF documents directly in the browser
+- 🎵 Play audio files with built-in controls
+- 📱 Responsive user interface
 - ⚡ Lightweight and fast
-- 🌐 Pure HTML, CSS & JavaScript (No frameworks)
+- 🌐 Built with pure HTML, CSS, and JavaScript (No frameworks required)
+- 📂 Drag & Drop file support
+- 📁 File upload support
 
 ---
 
 ## 📂 Project Structure
 
-```
+```text
 The_Document_Viewer/
 │
 ├── index.html
@@ -55,6 +59,45 @@ The_Document_Viewer/
 
 ---
 
+## 📂 Supported File Formats
+
+| Category | Supported Formats |
+|----------|-------------------|
+| 📄 Text | `.txt`, `.log`, `.json`, `.xml`, `.md`, `.c`, `.cpp`, `.h`, `.js`, `.py` |
+| 🖼️ Images | `.jpg`, `.jpeg`, `.png`, `.webp`, `.svg` |
+| 📑 Documents | `.pdf` |
+| 🎵 Audio | `.mp3`, `.wav`, `.ogg`, `.m4a`, `.aac` |
+
+### 📄 Text Files
+- TXT
+- LOG
+- JSON
+- XML
+- Markdown (MD)
+- C Source
+- C++ Source
+- C/C++ Header
+- JavaScript
+- Python
+
+### 🖼️ Image Files
+- JPG / JPEG
+- PNG
+- WebP
+- SVG
+
+### 📑 PDF Files
+- PDF
+
+### 🎵 Audio Files
+- MP3
+- WAV
+- OGG
+- M4A
+- AAC
+
+---
+
 ## 🚀 Getting Started
 
 ### Clone the Repository
@@ -63,40 +106,61 @@ The_Document_Viewer/
 git clone https://github.com/Rushin-Mod/The_Document_Viewer.git
 ```
 
-Navigate into the project folder:
+### Navigate to the Project Folder
 
 ```bash
 cd The_Document_Viewer
 ```
 
-Open `index.html` in your preferred web browser.
+### Run the Project
 
-No installation or dependencies are required.
+Simply open **index.html** in any modern web browser.
+
+No installation, dependencies, or build tools are required.
+
+---
+
+## 🌐 Browser Support
+
+| Browser | Supported |
+|----------|-----------|
+| Google Chrome | ✅ |
+| Microsoft Edge | ✅ |
+| Mozilla Firefox | ✅ |
+| Brave | ✅ |
+| Opera | ✅ |
 
 ---
 
 ## 📸 Screenshots
 
-Add screenshots of your application here.
+Add screenshots of the application inside a `screenshots/` folder.
+
+```text
+screenshots/
+├── home.png
+├── upload.png
+├── text-viewer.png
+├── image-viewer.png
+├── pdf-viewer.png
+└── audio-player.png
+```
 
 Example:
 
-```
-screenshots/
-├── home.png
-├── image-viewer.png
-├── pdf-viewer.png
-├── text-viewer.png
-└── audio-player.png
+```markdown
+![Home](screenshots/home.png)
 ```
 
 ---
 
-## 🛠 Technologies Used
+## 🛠️ Technologies Used
 
 - HTML5
 - CSS3
 - JavaScript (ES6)
+- FileReader API
+- Session Storage API
 
 ---
 
@@ -104,35 +168,39 @@ screenshots/
 
 ### 📄 Text Viewer
 
-- Displays text documents.
-- Clean and readable interface.
+- Displays supported text files
+- Clean and readable interface
+- Fast loading
 
 ### 🖼️ Image Viewer
 
-- View image files smoothly.
-- Responsive layout.
+- Displays common image formats
+- Responsive image scaling
+- Smooth viewing experience
 
 ### 📑 PDF Viewer
 
-- Displays PDF documents directly in the browser.
-- Includes a sample PDF.
+- Displays PDF documents directly in the browser
+- Includes sample PDF support
 
-### 🎵 Audio Viewer
+### 🎵 Audio Player
 
-- Built-in audio player.
-- Supports browser-compatible audio formats.
+- Built-in audio controls
+- Metadata support (Title, Artist, Album)
+- Album artwork support (where available)
 
 ---
 
 ## 🎯 Future Improvements
 
-- Dark/Light theme toggle
-- Drag & Drop support
-- Zoom controls
-- Full-screen viewing
-- Multiple file upload
-- Search inside text files
-- Better mobile optimization
+- 🌙 Dark / Light Theme
+- 🔍 Search within text files
+- 🔎 Zoom controls for PDF and Images
+- 🖥️ Full-screen viewing
+- 📂 Multiple file upload
+- 📑 Recent files history
+- ⭐ Favorites / Bookmarks
+- 📱 Enhanced mobile experience
 
 ---
 
@@ -141,7 +209,8 @@ screenshots/
 Contributions are welcome!
 
 1. Fork the repository
-2. Create a feature branch
+
+2. Create a new feature branch
 
 ```bash
 git checkout -b feature-name
@@ -153,15 +222,13 @@ git checkout -b feature-name
 git commit -m "Add new feature"
 ```
 
-4. Push to your branch
+4. Push the branch
 
 ```bash
 git push origin feature-name
 ```
 
 5. Open a Pull Request
-
----
 
 ---
 
@@ -173,4 +240,8 @@ GitHub: https://github.com/Rushin-Mod
 
 ---
 
-⭐ If you found this project useful, consider giving it a star!
+## ⭐ Support
+
+If you found this project useful, please consider giving it a **⭐ Star** on GitHub. Your support helps others discover the project and encourages future development.
+
+Happy Coding! 🚀

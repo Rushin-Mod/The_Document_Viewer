@@ -128,18 +128,6 @@ No installation, dependencies, or build tools are required.
 
 ---
 
-## 📸 Screenshots
-
-Add screenshots of the application inside a `screenshots/` folder.
-
-```text
-screenshots/
-├── home.png
-├── upload.png
-├── text-viewer.png
-├── image-viewer.png
-├── pdf-viewer.png
-└── audio-player.png
 ```
 
 Example:

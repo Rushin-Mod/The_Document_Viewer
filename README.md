@@ -100,40 +100,54 @@ The_Document_Viewer/
 
 ## 🚀 Getting Started
 
-### Clone the Repository
+### Option 1: Use the Live Demo (Recommended)
+
+No installation required.
+
+👉 https://the-document-viewer.vercel.app/
+
+Simply open the website in your browser and start viewing supported documents.
+
+---
+
+### Option 2: Run Locally
+
+#### Clone the repository
 
 ```bash
 git clone https://github.com/Rushin-Mod/The_Document_Viewer.git
 ```
 
-### Navigate to the Project Folder
+#### Navigate to the project
 
 ```bash
 cd The_Document_Viewer
 ```
 
-### Run the Project
+#### Install dependencies
 
-Simply open **index.html** in any modern web browser.
-
-No installation, dependencies, or build tools are required.
-
----
-
-## 🌐 Browser Support
-
-| Browser | Supported |
-|----------|-----------|
-| Google Chrome | ✅ |
-
----
-
+```bash
+npm install
 ```
 
-Example:
+#### Start the development server
 
-```markdown
-![Home](screenshots/home.png)
+```bash
+npm run dev
+```
+
+Open the URL shown in your terminal (typically `http://localhost:5173`).
+
+#### Build for production
+
+```bash
+npm run build
+```
+
+#### Preview the production build
+
+```bash
+npm run preview
 ```
 
 ---

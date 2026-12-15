@@ -104,7 +104,7 @@ The_Document_Viewer/
 
 No installation required.
 
-👉 https://the-document-viewer.vercel.app/
+👉 https://the-document-viewer.pages.dev
 
 Simply open the website in your browser and start viewing supported documents.
 
